@@ -1,0 +1,256 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#038ec5;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#038ec5;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+nav{
+    background:#1e293b;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    max-width:900px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+article{
+    background:#f8fafc;
+    padding:15px;
+    margin-top:15px;
+    border-left:5px solid #38bdf8;
+    border-radius:5px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+.perfil{
+    display:block;
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:20px auto;
+    border:5px solid #38bdf8;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+section{
+    opacity:1;
+    transform:none;
+}
+/* SECCIÓN INICIO */
+.inicio{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#eff6ff,#dbeafe);
+    border-radius:15px;
+}
+
+.inicio h2{
+    font-size:3rem;
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.inicio h3{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.inicio p{
+    max-width:700px;
+    margin:15px auto;
+}
+
+.datos{
+    margin-top:20px;
+}
+
+.datos span{
+    display:inline-block;
+    background:#38bdf8;
+    color:white;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.botones{
+    margin-top:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#38bdf8;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    margin:5px;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+.btn-secundario{
+    display:inline-block;
+    border:2px solid #38bdf8;
+    color:#38bdf8;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    margin:5px;
+}
+
+.btn-secundario:hover{
+    background:#38bdf8;
+    color:white;
+}
+nav{
+    background:#1e293b;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+article{
+    background:#f8fafc;
+    padding:15px;
+    margin-top:15px;
+    border-left:5px solid #38bdf8;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+article:hover{
+    transform:translateY(-5px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.15);
+}
+.info-personal{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.info-personal p{
+    background:#38bdf8;
+    color:rgb(7, 0, 73);
+    padding:10px 15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+.contenedor-habilidades{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.habilidad{
+    background:rgb(44, 240, 223);
+    padding:20px;
+    width:250px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.habilidad:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+.contenedor-proyectos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.proyecto{
+    width:280px;
+    padding:25px;
+    background:white;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.proyecto:hover{
+    transform:translateY(-10px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.icono{
+    font-size:50px;
+}
+
+.proyecto button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+}
